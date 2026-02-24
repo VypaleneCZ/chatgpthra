@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Battle Royale Arena Prototype</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="hud">
+      <div class="row">
+        <span>Kolo: <strong id="roundTimer">05:00</strong></span>
+        <span>Vlna: <strong id="waveLabel">1/4</strong></span>
+        <span>Zóna: <strong id="zoneLabel">120m</strong></span>
+      </div>
+      <div class="row">
+        <span>HP: <strong id="hpLabel">100</strong></span>
+        <span>Zbraň: <strong id="weaponLabel">Nůž (základ)</strong></span>
+        <span>Skill: <strong id="skillLabel">Připraven</strong></span>
+        <span>Skóre: <strong id="scoreLabel">0</strong></span>
+        <span>Naživu: <strong id="aliveLabel">15</strong></span>
+      </div>
+      <div class="row warning" id="eventLabel">Prozkoumávej svět, sbírej zbraně, přežij.</div>
+    </div>
+
+    <div id="crosshair" aria-hidden="true"></div>
+
+    <div id="mobileControls">
+      <div id="leftPad" class="touchPad">POHYB</div>
+      <div id="rightPad" class="touchPad">KAMERA</div>
+      <div id="buttons">
+        <button data-skill="1">1</button>
+        <button data-skill="2">2</button>
+        <button data-skill="3">3</button>
+        <button data-skill="4">4</button>
+        <button id="attackBtn">ÚTOK</button>
+      </div>
+    </div>
+
+    <div id="overlay">
+      <h1>Battle Royale: Prototype</h1>
+      <p>
+        Ovládání: WASD + myš, čísla 1-4 pro skilly, levé tlačítko myši útok.
+      </p>
+      <p>Na mobilu: levý panel pohyb, pravý panel kamera + tlačítka skillů.</p>
+      <button id="startBtn">Spustit hru</button>
+    </div>
+
+    <script type="module" src="game.js"></script>
+  </body>
+</html>
